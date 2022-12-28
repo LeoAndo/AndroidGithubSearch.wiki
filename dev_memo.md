@@ -5,7 +5,8 @@ https://github.com/yumemi-inc/flutter-engineer-codecheck<br>
 
 
 ## Github アクセストークンの作成手順
-https://docs.github.com/ja/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+`fine-grained personal access token`で作成した。<br>
+https://docs.github.com/ja/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#fine-grained-personal-access-token-%E3%81%AE%E4%BD%9C%E6%88%90
 
 ## Github APIのドメインにアクセスすると、各エントリポイントの情報が得れる！
 
