@@ -2,6 +2,8 @@
 https://developer.android.com/topic/architecture<br>
 
 ## 実装メモ
+- 各環境への切り替えはproduct flavorを使って制御します [PR](https://github.com/LeoAndo/AndroidGithubSearch/pull/50)
+- stub環境でテストする必要があれば、各FlavorにHiltのDataSource Moduleを配置する [PR](https://github.com/LeoAndo/AndroidGithubSearch/pull/52)
 - API KEYなどの秘匿情報は、 `local.properties`で管理する運用にしています。
 - ui layer
   - ComposeのPreviewを行いやすくするために、StatelessなComposableを作成しています。
