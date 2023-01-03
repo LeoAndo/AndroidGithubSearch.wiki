@@ -13,7 +13,7 @@ https://developer.android.com/topic/architecture<br>
   - ViewModel はStateHolderに該当します。シンプルな画面であれば、ViewModelなしで、`androidx.compose.runtime.saveable.rememberSaveable`を使う手もありかもしれない。
 
 - domain layer
-  - Android APIに依存しない、Pure Kotlinで実装する運用にしています。
+  - Android Platform API(packageがandroid.xxで始まるもの)に依存しない運用にしています。
   - [Threading](https://developer.android.com/jetpack/guide/domain-layer#threading)
   - Usecaseは、Dispatchersに(Default Thread)を使う運用にします。
   - Model(必要に応じてSerialize)はこのレイヤで持つ. Parcelable使う場合、Android APIに依存するので..。
