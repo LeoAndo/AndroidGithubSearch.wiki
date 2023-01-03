@@ -1,5 +1,6 @@
 アプリのアーキテクチャは以下のガイドラインを意識しています。<br>
 https://developer.android.com/topic/architecture<br>
+<img width="1075" alt="スクリーンショット 2023-01-03 21 27 05" src="https://user-images.githubusercontent.com/16476224/210357177-07092ed4-eca5-408d-8b34-eef176be1329.png">
 
 ## 実装メモ
 - 各環境への切り替えはproduct flavorを使って制御します [PR](https://github.com/LeoAndo/AndroidGithubSearch/pull/50)
