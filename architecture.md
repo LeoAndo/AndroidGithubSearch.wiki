@@ -16,7 +16,7 @@ https://developer.android.com/topic/architecture<br>
   - Android APIに依存しない、Pure Kotlinで実装する運用にしています。
   - [Threading](https://developer.android.com/jetpack/guide/domain-layer#threading)
   - Usecaseは、Dispatchersに(Default Thread)を使う運用にします。
-  - Model(Serialize)はこのレイヤで持つ. Parseable使うとAndroid APIに依存しちゃうけど、どっちがいいか..。
+  - Model(必要に応じてSerialize)はこのレイヤで持つ. Parcelable使う場合、Android APIに依存するので..。
   - ViewModelで同じロジックを作成したり、複数のRepositoryを呼び出してViewModelの処理が肥大化する場合はXXXUseCaseクラスを作成し処理を切り分ける運用にする。
     - https://www.youtube.com/watch?v=gIhjCh3U88I
 
