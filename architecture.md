@@ -25,6 +25,7 @@ https://developer.android.com/topic/architecture<br>
   - 小規模アプリでは、`domain entity` と `mapper`は不要かもしれない。`data entity`を直接UIレイヤーで使う。
     - https://www.youtube.com/watch?t=79&v=cfak1jDKM_4&feature=youtu.be
   - 異常系は、シールドクラスで作成したカスタムExceptionをthrowさせる。シールドにしておくとUIレイヤー側でチェック漏れを防げる。
+    - [link](https://github.com/LeoAndo/AndroidGithubSearch/pull/85)
   - [Threading](https://developer.android.com/jetpack/guide/data-layer#threading)
   - Repository or DataSourceには、Dispatchersに(IO Thread)を使う運用にします。
 - Proguard / R8
