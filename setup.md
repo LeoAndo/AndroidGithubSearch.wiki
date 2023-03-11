@@ -9,7 +9,9 @@
 **STEP2以降は、ローカル環境でリリースビルドを行いたい場合に必要です。<br>**
 
 ## STEP2: リリース用の署名ファイルの作成
-[手順](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)　を参考に作成してください。<br>
+[手順](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)　を参考に作成し、プロジェクトの直下に配置してください<br>
+<img width="503" alt="スクリーンショット 2023-03-11 18 20 03" src="https://user-images.githubusercontent.com/16476224/224476190-6aff7ef9-de6b-4004-9e04-566eaddc0e5b.png">
+
 
 ## STEP3: リリース用の署名ファイルのパスワード設定
 
