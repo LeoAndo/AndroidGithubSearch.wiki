@@ -8,6 +8,7 @@ https://developer.android.com/topic/architecture<br>
 - API KEYなどの秘匿情報は、 `local.properties`で管理する運用にしています。
 - ui layer
   - ComposeのPreviewを行いやすくするために、StatelessなComposableを作成しています。
+  - Composableの引数にListなどの不安定な型の値を渡さない設計にする 理由は[ここ](https://github.com/LeoAndo/development-conference-memo/issues/322#issuecomment-1556570578)
   - シンプルなロジックであればViewModelで直接Repositoryを呼び出します。
   - エラーハンドリング(try catch)はViewModelで行います。
   - [Threading](https://developer.android.com/jetpack/guide/ui-layer#threading-concurrency)
