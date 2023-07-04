@@ -9,6 +9,8 @@ https://developer.android.com/topic/architecture<br>
 - ui layer
   - ComposeのPreviewを行いやすくするために、StatelessなComposableを作成しています。
   - Composableの引数にListなどの不安定な型の値を渡さない設計にする 理由は[ここ](https://github.com/LeoAndo/development-conference-memo/issues/322#issuecomment-1556570578)
+  - XXXEffect関数内で直接ラムダ式を呼び出すのは安全でないため、必ず[rememberUpdatedState](https://developer.android.com/jetpack/compose/side-effects?hl=ja#rememberupdatedstate)を使う
+    - https://github.com/LeoAndo/android-jetpack-compose-training/issues/69#issuecomment-1289922905
   - シンプルなロジックであればViewModelで直接Repositoryを呼び出します。
   - エラーハンドリング(try catch)はViewModelで行います。
   - [Threading](https://developer.android.com/jetpack/guide/ui-layer#threading-concurrency)
